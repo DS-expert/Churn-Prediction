@@ -1,5 +1,6 @@
 from src.utils.config import load_config
 from sklearn.linear_model import LogisticRegression
+import joblib
 config = load_config()
 
 def train_logisticRegression(train_set, train_label):
@@ -19,3 +20,6 @@ def train_logisticRegression(train_set, train_label):
     logistic.fit(train_set, train_label)
 
     return logistic
+
+def save_model(model, file_path=config["paths"]["model_path"]):
+    joblib.dump(model, file_path)

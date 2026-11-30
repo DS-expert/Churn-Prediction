@@ -16,6 +16,7 @@ paths:
   y_train_preprocessed: "data/preprocessed/y_train.joblib"
   y_test_preprocessed: "data/preprocessed/y_test.joblib"
   y_val_preprocessed: "data/preprocessed/y_val.joblib"
+  model_path: "model/logistic_regression.pkl"
 
 data:
   test_size: 0.2
